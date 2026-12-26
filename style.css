@@ -1,0 +1,21 @@
+
+body {
+    background-color: #101114;
+    color: white;
+}
+
+h1 {
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
